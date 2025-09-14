@@ -1,0 +1,5 @@
+hub LNCaP_Input
+shortLabel LNCaP Input Hub
+longLabel Hub with LNCaP input GSM715395 bigWig
+genomesFile genomes.txt
+email your.email@buffalo.edu

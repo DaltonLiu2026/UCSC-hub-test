@@ -1,0 +1,15 @@
+track LNCaP_Input_CPM
+bigDataUrl https://daltonliu2026.github.io/ucsc-hub-test/GSM715395.hg38.cpm.bw
+shortLabel Input CPM
+longLabel LNCaP genomic input GSM715395 (CPM normalized)
+type bigWig
+visibility full
+autoScale on
+
+track LNCaP_Input_Raw
+bigDataUrl https://daltonliu2026.github.io/ucsc-hub-test/GSM715395.hg38.raw.bw
+shortLabel Input Raw
+longLabel LNCaP genomic input GSM715395 (Raw coverage)
+type bigWig
+visibility hide
+autoScale on
